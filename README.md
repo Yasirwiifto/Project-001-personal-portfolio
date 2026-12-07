@@ -1,10 +1,8 @@
 # Project 001 — Personal Cloud & IT Portfolio
 
 **Author:** Yasir Mohamed
-**Start date:** 4 December 2026
 **Status:** In development
 **Methodology:** Agile Development
-**Target release:** 7 December 2026
 
 ## Project Overview
 
