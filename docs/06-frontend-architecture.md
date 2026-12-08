@@ -46,22 +46,26 @@ The website will contain the following primary pages:
 - Blog — articles, research and personal insights.
 - Contact — professional contact channels.
 
-## 5. Planned Routing Structure
+## 5. Routing Structure
 
-| Route | Page |
-|---|---|
-| / | Home |
-| /about | About |
-| /experience | Experience |
-| /projects | Projects |
-| /projects/:slug | Individual project |
-| /blog | Blog |
-| /blog/:slug | Individual article |
-| /contact | Contact |
-| * | Page not found |
+| Route | Page | Status |
+|---|---|---|
+| / | Home | Implemented |
+| /about | About | Implemented |
+| /experience | Experience | Implemented |
+| /projects | Projects | Implemented |
+| /projects/:slug | Individual project | Pending |
+| /blog | Blog | Implemented |
+| /blog/:slug | Individual article | Pending |
+| /contact | Contact | Implemented |
+| * | Page not found | Implemented |
 
-The route definitions and page components remain
-pending at this checkpoint.
+The six primary page routes and wildcard fallback
+route are now implemented and verified through
+local browser testing.
+
+Individual project and article routes remain pending.
+
 
 ## 6. Checkpoint 01 — React Router Integration
 
@@ -241,13 +245,15 @@ measurements rather than a formal performance benchmark.
 - [x] Verify development server and HMR.
 - [x] Integrate BrowserRouter.
 - [x] Complete initial build and lint checks.
-- [ ] Establish component and page directories.
-- [ ] Create individual page components.
-- [ ] Configure application routes.
+- [x] Establish component and page directories.
+- [x] Create individual page components.
+- [x] Configure primary application routes.
+- [x] Verify direct URL access and fallback routing locally.
 - [ ] Implement the shared navigation header.
 - [ ] Implement the shared footer.
-- [ ] Test page navigation and direct URL access.
-- [ ] Update documentation and complete final verification.
+- [ ] Implement individual project and article routes.
+- [ ] Test internal navigation.
+- [ ] Complete final documentation and verification.
 
 ## 10. Version Control Strategy
 
@@ -281,3 +287,90 @@ Each checkpoint follows this workflow:
 - [Development Environment](03-development-environment.md)
 - [Brand Typography](04-brand-typography.md)
 - [Brand Colour and Theme](05-brand-colour-and-theme.md)
+
+## 13. Checkpoint 02 — Page Components and Routing
+
+### 13.1 Objective
+
+Establish independent page components and implement
+client-side routing for the personal portfolio website.
+
+### 13.2 Implementation
+
+- Created the components and pages directories.
+- Created seven independent React page components.
+- Configured application routes in src/App.tsx.
+- Removed the Vite starter interface.
+- Implemented wildcard fallback routing.
+- Preserved the existing brand typography and dark theme.
+
+### 13.3 Browser Testing
+
+| Route | Expected Page | Result |
+|---|---|---|
+| / | Home | Passed |
+| /about | About | Passed |
+| /experience | Experience | Passed |
+| /projects | Projects | Passed |
+| /blog | Blog | Passed |
+| /contact | Contact | Passed |
+| /unknown | 404 — Page Not Found | Passed |
+
+All seven route-rendering tests passed in Chrome
+using the local development server.
+
+The custom 404 page confirms client-side fallback
+routing. Production HTTP status codes remain unverified.
+
+### 13.4 Code Quality Validation
+
+Executed:
+
+```bash
+npm run build && npm run lint
+```
+
+| Validation | Result |
+|---|---|
+| TypeScript compilation | Passed |
+| Vite production build | Passed |
+| ESLint | Passed |
+
+### 13.5 Build Metrics
+
+| Metric | Previous | Current |
+|---|---:|---:|
+| Modules transformed | 25 | 28 |
+| Build duration | 143 ms | 139 ms |
+| JavaScript bundle | 258.97 kB | 259.12 kB |
+| Gzip JavaScript | 82.16 kB | 82.31 kB |
+| CSS bundle | 16.33 kB | 14.04 kB |
+| Gzip CSS | 6.03 kB | 5.37 kB |
+
+These results represent individual local builds,
+not formal performance benchmarks.
+
+### 13.6 Technical Knowledge Gained
+
+- Modular component architecture.
+- Separation of concerns.
+- Client-side routing.
+- URL-to-component mapping.
+- Wildcard fallback routes.
+- Production build validation.
+- Static code analysis using ESLint.
+
+### 13.7 Outstanding Tasks
+
+- Shared header and navigation.
+- Shared footer.
+- Internal navigation testing.
+- Responsive layout.
+- Individual project and article routes.
+- Production hosting configuration.
+
+### 13.8 Version Control
+
+Planned commit message:
+
+`feat: establish portfolio page components and routes`
