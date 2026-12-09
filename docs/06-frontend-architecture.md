@@ -479,3 +479,163 @@ not formal performance benchmarks.
 Planned commit message:
 
 `feat: implement shared header navigation and footer`
+
+## 15. Checkpoint 04 — Responsive Layout and Accessibility
+
+### 15.1 Objective
+
+Implement a responsive and keyboard-accessible application
+layout that provides consistent navigation across mobile,
+tablet and desktop screen sizes.
+
+### 15.2 Implementation
+
+- Implemented a responsive mobile navigation menu.
+- Added an interactive Menu and Close toggle.
+- Used React state to manage navigation visibility.
+- Used React Router location tracking to close the menu
+  when the application route changes.
+- Implemented automatic menu closure after link activation.
+- Implemented Escape key support.
+- Implemented keyboard focus restoration.
+- Added aria-expanded and aria-controls attributes.
+- Added an accessible navigation label.
+- Implemented visible keyboard focus indicators.
+- Introduced a mobile navigation breakpoint below 768px.
+- Improved mobile header, main content and footer spacing.
+- Added minimum-height controls for mobile navigation.
+- Preserved the approved dark theme and turquoise accent.
+- Preserved the existing desktop navigation layout.
+
+### 15.3 Modified Files
+
+| File | Responsibility |
+|---|---|
+| Header.tsx | Menu state, toggle controls and focus management |
+| Navigation.tsx | Navigation visibility and link activation |
+| index.css | Responsive layout and accessibility styling |
+
+### 15.4 Responsive Layout Testing
+
+| Viewport | Layout | Result |
+|---|---|---|
+| 320 × 842 | Small mobile | Passed |
+| 380 × 842 | Mobile | Passed |
+| 767 × 842 | Mobile breakpoint boundary | Passed |
+| 768 × 842 | Tablet breakpoint boundary | Passed |
+| 1024 × 842 | Large tablet / small desktop | Passed |
+| 1440 × 900 | Desktop | Passed |
+
+The application displayed collapsible navigation below
+768px and horizontal navigation at 768px and above.
+
+No visible horizontal clipping occurred during mobile
+layout testing.
+
+### 15.5 Functional Testing
+
+| Test | Result |
+|---|---|
+| Mobile menu opening | Passed |
+| Mobile menu closing | Passed |
+| About navigation | Passed |
+| Experience navigation | Passed |
+| Projects navigation | Passed |
+| Blog navigation | Passed |
+| Contact navigation | Passed |
+| Active navigation styling | Passed |
+| Automatic menu closure | Passed |
+| Browser Back navigation | Passed |
+| Browser Forward navigation | Passed |
+| Brand link navigation | Passed |
+| Footer Contact link | Passed |
+| External GitHub link | Passed |
+
+### 15.6 Keyboard Accessibility Testing
+
+| Test | Result |
+|---|---|
+| Tab navigation | Passed |
+| Visible focus indicators | Passed |
+| Enter key activation | Passed |
+| Space key activation | Passed |
+| Shift + Tab reverse navigation | Passed |
+| Escape key menu closure | Passed |
+| Focus restoration to menu button | Passed |
+| Keyboard link activation | Passed |
+
+Manual keyboard testing confirmed that users could operate
+the mobile navigation without a mouse.
+
+Full accessibility compliance and assistive technology
+compatibility require further evaluation.
+
+### 15.7 Horizontal Overflow Testing
+
+Testing took place in Chrome Incognito mode.
+
+| Measurement | Result |
+|---|---|
+| Viewport width | 320px |
+| Content width | 320px |
+| Horizontal overflow | False |
+
+The closed mobile layout passed the quantitative horizontal
+overflow test. The expanded menu also passed visual testing.
+
+### 15.8 Browser Console Validation
+
+Browser extension-related warnings appeared during testing
+in the standard Chrome browsing session.
+
+Testing in Chrome Incognito mode showed no visible
+application errors or warnings.
+
+### 15.9 Code Quality Validation
+
+Executed:
+
+`npm run build && npm run lint`
+
+| Validation | Result |
+|---|---|
+| TypeScript compilation | Passed |
+| Vite production build | Passed |
+| ESLint validation | Passed |
+
+### 15.10 Build Metrics
+
+| Metric | Previous | Current |
+|---|---|---|
+| Modules transformed | 31 | 31 |
+| Build duration | 143ms | 139ms |
+| HTML bundle | 0.48 kB | 0.48 kB |
+| CSS bundle | 15.10 kB | 16.13 kB |
+| CSS gzip | 5.65 kB | 5.88 kB |
+| JavaScript bundle | 260.41 kB | 260.94 kB |
+| JavaScript gzip | 82.69 kB | 82.94 kB |
+
+The combined compressed CSS and JavaScript size increased
+by approximately 0.48 kB (0.54%).
+
+### 15.11 Technical Knowledge Gained
+
+- Responsive web design.
+- CSS media queries.
+- Responsive breakpoints.
+- Boundary value analysis.
+- React state management.
+- Conditional rendering and styling.
+- Keyboard accessibility.
+- ARIA attributes.
+- Focus management.
+- Browser history navigation.
+- Horizontal overflow detection.
+- Production build validation.
+- Regression testing.
+
+### 15.12 Version Control
+
+Planned commit message:
+
+`feat: implement responsive navigation and keyboard accessibility`

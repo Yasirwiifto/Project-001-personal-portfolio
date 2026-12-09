@@ -1,5 +1,10 @@
 import { NavLink } from 'react-router'
 
+interface NavigationProps {
+  isOpen: boolean
+  onNavigate: () => void
+}
+
 const navigationLinks = [
   { label: 'About', path: '/about' },
   { label: 'Experience', path: '/experience' },
@@ -8,13 +13,20 @@ const navigationLinks = [
   { label: 'Contact', path: '/contact' },
 ]
 
-function Navigation() {
+function Navigation({ isOpen, onNavigate }: NavigationProps) {
   return (
-    <nav className="site-navigation" aria-label="Main navigation">
+    <nav
+      id="main-navigation"
+      className={`site-navigation${isOpen ? ' is-open' : ''}`}
+      aria-label="Main navigation"
+    >
       <ul className="navigation-list">
         {navigationLinks.map((link) => (
           <li key={link.path}>
-            <NavLink to={link.path}>
+            <NavLink
+              to={link.path}
+              onClick={onNavigate}
+            >
               {link.label}
             </NavLink>
           </li>
