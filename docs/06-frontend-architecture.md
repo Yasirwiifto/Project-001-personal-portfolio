@@ -374,3 +374,108 @@ not formal performance benchmarks.
 Planned commit message:
 
 `feat: establish portfolio page components and routes`
+
+## 14. Checkpoint 03 — Shared Header, Navigation and Footer
+
+### 14.1 Objective
+
+Establish a consistent and reusable application layout
+across the personal portfolio website.
+
+### 14.2 Implementation
+
+- Created Header.tsx.
+- Created Navigation.tsx.
+- Created Footer.tsx.
+- Integrated shared components into App.tsx.
+- Implemented client-side navigation using React Router.
+- Implemented active and hover navigation styling.
+- Updated the brand wordmark to Yasir Mohamed.
+- Preserved the approved dark theme and turquoise accent.
+- Added keyboard focus styling.
+- Implemented a dynamic copyright year.
+- Added GitHub and Contact links to the footer.
+
+### 14.3 Component Responsibilities
+
+| Component | Responsibility |
+|---|---|
+| Header | Brand identity and shared navigation |
+| Navigation | Primary page links and active route styling |
+| Footer | Copyright information and additional links |
+| App | Shared layout and application routing |
+| index.css | Global styling and layout rules |
+
+### 14.4 Browser Testing
+
+| Test | Result |
+|---|---|
+| Home page rendering | Passed |
+| About page rendering | Passed |
+| Experience page rendering | Passed |
+| Projects page rendering | Passed |
+| Blog page rendering | Passed |
+| Contact page rendering | Passed |
+| Shared header rendering | Passed |
+| Shared footer rendering | Passed |
+| Active navigation styling | Observed |
+| Browser history navigation | Pending confirmation |
+| Footer link functionality | Pending confirmation |
+| Responsive layout testing | Pending |
+| Keyboard accessibility testing | Pending |
+
+### 14.5 Code Quality Validation
+
+Executed:
+
+```bash
+npm run build && npm run lint
+```
+
+| Validation | Result |
+|---|---|
+| TypeScript compilation | Passed |
+| Vite production build | Passed |
+| ESLint | Passed |
+
+### 14.6 Build Metrics
+
+| Metric | Previous | Current |
+|---|---|---|
+| Modules transformed | 28 | 31 |
+| Build duration | 139 ms | 143 ms |
+| JavaScript bundle | 259.12 kB | 260.41 kB |
+| Gzip JavaScript | 82.31 kB | 82.69 kB |
+| CSS bundle | 14.04 kB | 15.10 kB |
+| Gzip CSS | 5.37 kB | 5.65 kB |
+
+These measurements represent individual local builds,
+not formal performance benchmarks.
+
+### 14.7 Technical Knowledge Gained
+
+- Reusable React components.
+- Component composition.
+- Separation of concerns.
+- React Router Link and NavLink.
+- Active route styling.
+- Semantic HTML.
+- CSS Flexbox.
+- CSS custom properties.
+- Keyboard focus styling.
+- Dynamic JavaScript values.
+- Production build validation.
+
+### 14.8 Outstanding Tasks
+
+- Complete remaining navigation tests.
+- Implement responsive desktop and mobile layouts.
+- Conduct accessibility testing.
+- Implement individual project and article routes.
+- Configure production hosting.
+
+### 14.9 Version Control
+
+Planned commit message:
+
+`feat: implement shared header navigation and footer`
