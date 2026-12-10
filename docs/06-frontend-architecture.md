@@ -46,6 +46,7 @@ The website will contain the following primary pages:
 - Blog — articles, research and personal insights.
 - Contact — professional contact channels.
 
+
 ## 5. Routing Structure
 
 | Route | Page | Status |
@@ -54,17 +55,27 @@ The website will contain the following primary pages:
 | /about | About | Implemented |
 | /experience | Experience | Implemented |
 | /projects | Projects | Implemented |
-| /projects/:slug | Individual project | Pending |
+| /projects/:slug | Individual project | Implemented |
 | /blog | Blog | Implemented |
-| /blog/:slug | Individual article | Pending |
+| /blog/:slug | Individual article | Implemented |
 | /contact | Contact | Implemented |
 | * | Page not found | Implemented |
 
-The six primary page routes and wildcard fallback
-route are now implemented and verified through
-local browser testing.
+All nine route definitions are now implemented
+and verified through local browser testing.
 
-Individual project and article routes remain pending.
+Individual project and article pages use dynamic
+URL parameters and structured TypeScript data.
+
+Invalid project and article slugs display
+resource-specific fallback pages.
+
+Unknown application routes display the global
+page-not-found component.
+
+Production hosting and HTTP status codes
+remain unverified.
+
 
 
 ## 6. Checkpoint 01 — React Router Integration
@@ -206,7 +217,7 @@ A temporary heading modification confirmed that:
 | TypeScript compilation | Passed |
 | Production build | Passed |
 | ESLint | Passed |
-| Application route navigation | Pending |
+| Application route navigation | Passed |
 
 No application errors appeared in the visible
 browser console during initial router integration.
@@ -236,6 +247,7 @@ after integrating React Router.
 Build duration represents individual local build
 measurements rather than a formal performance benchmark.
 
+
 ## 9. Implementation Progress
 
 - [x] Approve website architecture and navigation.
@@ -249,11 +261,17 @@ measurements rather than a formal performance benchmark.
 - [x] Create individual page components.
 - [x] Configure primary application routes.
 - [x] Verify direct URL access and fallback routing locally.
-- [ ] Implement the shared navigation header.
-- [ ] Implement the shared footer.
-- [ ] Implement individual project and article routes.
-- [ ] Test internal navigation.
+- [x] Implement the shared navigation header.
+- [x] Implement the shared footer.
+- [x] Implement responsive navigation.
+- [x] Implement keyboard accessibility features.
+- [x] Implement individual project and article routes.
+- [x] Implement structured project and article data.
+- [x] Test internal navigation.
+- [x] Verify dynamic routes on desktop and mobile.
+- [x] Complete checkpoint build and lint validation.
 - [ ] Complete final documentation and verification.
+
 
 ## 10. Version Control Strategy
 
@@ -639,3 +657,225 @@ by approximately 0.48 kB (0.54%).
 Planned commit message:
 
 `feat: implement responsive navigation and keyboard accessibility`
+
+
+## 16. Checkpoint 05 — Individual Project and Article Routes
+
+### 16.1 Objective
+
+Implement reusable, data-driven project and article
+pages using dynamic routing and structured TypeScript
+data.
+
+### 16.2 Implementation
+
+- Created the src/data directory.
+- Defined Project and Article TypeScript interfaces.
+- Created structured project and article datasets.
+- Implemented dynamic project and article routes.
+- Used useParams to retrieve URL parameters.
+- Used Array.find to locate individual records.
+- Used Array.map to generate project and article listings.
+- Used unique slugs as React list keys.
+- Implemented dynamic links using template literals.
+- Implemented resource-specific fallback pages.
+- Added return navigation to Projects and Blog.
+- Preserved the shared header, navigation and footer.
+- Preserved active parent navigation styling.
+
+### 16.3 Files Created
+
+| File | Responsibility |
+|---|---|
+| src/data/projects.ts | Project interface and structured data |
+| src/data/articles.ts | Article interface and structured data |
+| src/pages/ProjectDetails.tsx | Individual project rendering |
+| src/pages/ArticleDetails.tsx | Individual article rendering |
+
+### 16.4 Files Modified
+
+| File | Responsibility |
+|---|---|
+| src/App.tsx | Dynamic route configuration |
+| src/pages/Projects.tsx | Data-driven project listing |
+| src/pages/Blog.tsx | Data-driven article listing |
+| src/index.css | Heading line-height correction |
+
+### 16.5 Architecture and Design Rationale
+
+Project and article data are maintained separately
+from presentation components.
+
+This separation of concerns allows new content
+to be added without creating a separate React
+component or route definition for every record.
+
+Each record uses a unique, URL-friendly slug
+to identify its corresponding detail page.
+
+### 16.6 Dynamic Route Testing
+
+| Route | Expected Result | Status |
+|---|---|---|
+| /projects | Project listing | Passed |
+| /projects/personal-portfolio | Project details | Passed |
+| /projects/aws-cloud-lab | Project Not Found | Passed |
+| /blog | Article listing | Passed |
+| /blog/cloud-learning-journey | Article details | Passed |
+| /blog/linux-fundamentals | Article Not Found | Passed |
+| /projects/projects/aws-cloud-lab | Global 404 page | Passed |
+
+Invalid slugs were intentionally used to verify
+resource-specific error handling.
+
+The application correctly distinguishes between
+unrecognised routes and missing content records.
+
+### 16.7 Functional Testing
+
+| Test | Result |
+|---|---|
+| Project listing rendering | Passed |
+| Article listing rendering | Passed |
+| Project detail navigation | Passed |
+| Article detail navigation | Passed |
+| Project technology list rendering | Passed |
+| Back to Projects from valid project | Passed |
+| Back to Projects from missing project | Passed |
+| Back to Blog from valid article | Passed |
+| Back to Blog from missing article | Passed |
+| Active parent navigation styling | Passed |
+| Primary route regression testing | Passed |
+| Local direct URL access | Passed |
+| Local page refresh | Passed |
+
+### 16.8 Responsive Layout Testing
+
+Manual testing was performed using Chrome
+on desktop and at a mobile viewport of 320 × 842px.
+
+| Mobile Test | Result |
+|---|---|
+| Project listing | Passed |
+| Project detail page | Passed |
+| Article listing | Passed |
+| Article detail page | Passed |
+| Project Not Found page | Passed |
+| Article Not Found page | Passed |
+| Global 404 page | Passed |
+| Mobile navigation | Passed |
+| Return navigation | Passed |
+| Multiline heading readability | Passed |
+
+No visible horizontal clipping occurred
+during mobile testing.
+
+### 16.9 Defect Identification and Resolution
+
+During mobile testing, multiline h1 headings
+displayed overlapping lines of text.
+
+The issue affected longer project and article
+titles at narrow viewport widths.
+
+The global h1 rule in src/index.css was updated
+to include the following declaration:
+
+`line-height: 1.2;`
+
+Subsequent mobile testing confirmed that
+multiline headings displayed with appropriate
+vertical spacing.
+
+### 16.10 Development Troubleshooting
+
+A JSX page component was temporarily placed
+inside a TypeScript data file using the .ts
+extension.
+
+This caused parsing and compilation errors.
+
+The issue was resolved by restoring the
+structured data file and placing the JSX
+component inside its corresponding .tsx file.
+
+This reinforced the distinction between
+TypeScript data modules and React components.
+
+### 16.11 Browser Console Validation
+
+Chrome Incognito mode was used during
+mobile testing.
+
+No visible application runtime errors were
+observed in the console during the final tests.
+
+Filtered console messages were not fully inspected.
+
+### 16.12 Code Quality Validation
+
+Executed:
+
+`npm run build && npm run lint`
+
+| Validation | Result |
+|---|---|
+| TypeScript compilation | Passed |
+| Vite production build | Passed |
+| ESLint validation | Passed |
+
+### 16.13 Build Metrics
+
+| Metric | Previous | Current |
+|---|---|---|
+| Modules transformed | 31 | 35 |
+| Build duration | 139ms | 142ms |
+| HTML bundle | 0.48 kB | 0.48 kB |
+| CSS bundle | 16.13 kB | 16.15 kB |
+| CSS gzip | 5.88 kB | 5.89 kB |
+| JavaScript bundle | 260.94 kB | 263.31 kB |
+| JavaScript gzip | 82.94 kB | 83.44 kB |
+| Combined CSS and JavaScript gzip | 88.82 kB | 89.33 kB |
+
+The combined compressed CSS and JavaScript
+size increased by approximately 0.51 kB (0.57%).
+
+Build duration represents individual local
+measurements rather than a formal performance
+benchmark.
+
+### 16.14 Technical Knowledge Gained
+
+- Dynamic client-side routing.
+- URL parameters and slugs.
+- React Router useParams.
+- TypeScript interfaces.
+- Union types.
+- Typed arrays.
+- Data-driven rendering.
+- Array.map and Array.find.
+- Template literals.
+- React list keys.
+- Conditional rendering.
+- Resource-specific error handling.
+- Separation of concerns.
+- Distinction between .ts and .tsx files.
+- CSS line-height.
+- Responsive and regression testing.
+
+### 16.15 Outstanding Considerations
+
+- Final visual design of project and article pages.
+- Detailed project case study content.
+- Blog article content and publication workflow.
+- Preventing unintended public exposure of draft articles.
+- Bilingual content implementation.
+- Production hosting and direct URL configuration.
+- Search engine optimisation.
+- Further accessibility evaluation.
+
+### 16.16 Version Control
+
+Planned commit message:
+
+`feat: implement dynamic project and article routes`
