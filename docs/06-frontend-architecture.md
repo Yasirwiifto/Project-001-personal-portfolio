@@ -658,7 +658,6 @@ Planned commit message:
 
 `feat: implement responsive navigation and keyboard accessibility`
 
-
 ## 16. Checkpoint 05 — Individual Project and Article Routes
 
 ### 16.1 Objective
@@ -879,3 +878,303 @@ benchmark.
 Planned commit message:
 
 `feat: implement dynamic project and article routes`
+
+## 17. Checkpoint 06 — Final Cleanup and Production Validation
+
+**Date:** 10 December 2026
+
+**Status:** Implementation and local validation complete; version control pending.
+
+### 17.1 Objective
+
+Complete the frontend architecture milestone by removing unused
+starter assets, refining HTML metadata, validating the production
+build and performing final regression testing.
+
+### 17.2 Code and Asset Cleanup
+
+Removed unused Vite starter files and assets:
+
+- `src/App.css`
+- `src/assets/hero.png`
+- `src/assets/react.svg`
+- `src/assets/vite.svg`
+- `public/icons.svg`
+
+Removed obsolete CSS selectors from `src/index.css`:
+
+- `#social .button-icon`
+- `.counter`
+
+Retained the existing brand colour palette, typography,
+heading line-height and shared application layout.
+
+The cleanup reduces unnecessary files and obsolete styling
+within the project.
+
+### 17.3 HTML Metadata
+
+Updated the document title in `index.html` to:
+
+`Yasir Mohamed | Aspiring Cloud & IT Professional`
+
+Used the HTML entity `&amp;` to represent the ampersand.
+
+Retained the existing:
+
+- HTML language declaration.
+- UTF-8 character encoding.
+- Responsive viewport configuration.
+- Favicon reference.
+- React application entry point.
+
+### 17.4 Production Preview Environment
+
+Validated the compiled application using Vite's local
+production preview server.
+
+| Configuration | Value |
+|---|---|
+| Preview URL | http://localhost:4173 |
+| Browser | Google Chrome |
+| Browser mode | Incognito |
+| Build tool | Vite 8.4.1 |
+| Mobile viewport | 390 × 842 CSS pixels |
+| Network throttling | None |
+| Browser cache during final network test | Disabled |
+
+The production preview serves the compiled application
+rather than the development source files.
+
+### 17.5 Desktop Navigation Testing
+
+| Test | Result |
+|---|---|
+| Home page | Passed |
+| About page | Passed |
+| Experience page | Passed |
+| Projects page | Passed |
+| Blog page | Passed |
+| Contact page | Passed |
+| Brand logo navigation | Passed |
+
+### 17.6 Dynamic Routing and Error Handling
+
+| Test | Result |
+|---|---|
+| Valid project details route | Passed |
+| Valid article details route | Passed |
+| Back to Projects navigation | Passed |
+| Back to Blog navigation | Passed |
+| Project details page refresh | Passed |
+| Article details page refresh | Passed |
+| Invalid project slug | Passed |
+| Invalid article slug | Passed |
+| Unknown page route | Passed |
+| Invalid project recovery link | Passed |
+| Invalid article recovery link | Passed |
+
+Verified that the application displays appropriate
+resource-specific error messages and a general
+404 Page Not Found interface.
+
+These tests validate client-side error handling.
+HTTP 404 response status codes were not verified.
+
+### 17.7 Mobile Responsive Testing
+
+Tested the application using Chrome DevTools with
+a viewport of 390 × 842 CSS pixels.
+
+| Test | Result |
+|---|---|
+| Home page | Passed |
+| About page | Passed |
+| Experience page | Passed |
+| Projects page | Passed |
+| Project details page | Passed |
+| Blog page | Passed |
+| Article details page | Passed |
+| Contact page | Passed |
+| Mobile menu display | Passed |
+| Active navigation styling | Passed |
+| Back to Projects navigation | Passed |
+| Back to Blog navigation | Passed |
+
+The shared header, navigation, main content and footer
+displayed correctly within the tested viewport.
+
+### 17.8 Keyboard Accessibility Testing
+
+Performed manual keyboard accessibility testing
+on the production preview.
+
+All seven desktop keyboard accessibility tests passed.
+
+Verified keyboard interaction and visible focus behaviour
+during manual testing.
+
+These results represent basic accessibility validation
+rather than full WCAG compliance.
+
+### 17.9 Browser Console Validation
+
+Inspected Chrome DevTools during production preview testing.
+
+| Check | Result |
+|---|---|
+| Visible JavaScript errors | None observed |
+| Visible console warnings | None observed |
+| Browser-reported issues | None reported |
+| Extension content scripts | None detected |
+
+Used Incognito mode to minimise interference from
+browser extensions.
+
+### 17.10 Network Request Validation
+
+Performed a fresh homepage load with the browser cache
+disabled and no network throttling.
+
+| Resource | HTTP Status | Result |
+|---|---|---|
+| HTML document | 200 | Passed |
+| JavaScript bundle | 200 | Passed |
+| CSS stylesheet | 200 | Passed |
+| Inter font | 200 | Passed |
+| Favicon | 200 | Passed |
+
+#### Network Measurements
+
+| Metric | Result |
+|---|---|
+| Total requests | 5 |
+| Successful requests | 5 |
+| Failed requests | 0 |
+| Data transferred | 140 kB |
+| Total resource size | 338 kB |
+| Network finish time | 91 ms |
+| DOMContentLoaded | 79 ms |
+
+All requested homepage resources loaded successfully.
+
+These measurements represent a single local production
+preview test. They do not establish real-world website
+performance or production hosting performance.
+
+### 17.11 Code Quality Validation
+
+Executed the following commands:
+
+`npm run build`
+
+`npm run lint`
+
+| Validation | Result |
+|---|---|
+| TypeScript compilation | Passed |
+| Vite production build | Passed |
+| ESLint validation | Passed |
+
+No build or lint errors were reported.
+
+### 17.12 Final Build Metrics
+
+| Metric | Previous | Current |
+|---|---|---|
+| Modules transformed | 35 | 35 |
+| Build duration | 142 ms | 137 ms |
+| HTML bundle | 0.48 kB | 0.50 kB |
+| CSS bundle | 16.15 kB | 16.08 kB |
+| CSS gzip | 5.89 kB | 5.85 kB |
+| JavaScript bundle | 263.31 kB | 263.31 kB |
+| JavaScript gzip | 83.44 kB | 83.43 kB |
+| Combined CSS and JavaScript gzip | 89.33 kB | 89.28 kB |
+
+The combined compressed CSS and JavaScript size
+decreased by approximately 0.05 kB.
+
+Build durations represent individual local measurements
+rather than a formal performance benchmark.
+
+### 17.13 Technical Knowledge Gained
+
+- Unused asset identification and removal.
+- CSS selector cleanup.
+- HTML metadata and character entities.
+- Git tracked file removal.
+- Staging area and working directory management.
+- Development and production environment differences.
+- Production preview testing.
+- Regression testing.
+- Dynamic route validation.
+- Client-side error handling.
+- Responsive design testing.
+- Keyboard accessibility testing.
+- Browser developer tools.
+- HTTP status codes.
+- Browser caching.
+- Network request inspection.
+- Resource transfer and compression.
+- DOMContentLoaded measurements.
+- Technical documentation and quality assurance.
+
+### 17.14 Outstanding Considerations
+
+The following work remains outside the completed
+local frontend architecture validation:
+
+- Final homepage visual design.
+- Professional portrait and cloud architecture visual.
+- Reusable project and article card design.
+- Detailed personal and professional content.
+- Project case studies.
+- Blog content and publication workflow.
+- Preventing public exposure of unpublished drafts.
+- Bilingual content implementation.
+- Contact functionality.
+- Final branding assets and favicon.
+- Search engine optimisation.
+- Cross-browser and physical device testing.
+- Comprehensive accessibility evaluation.
+- Production hosting and direct URL configuration.
+- Real-world performance testing.
+
+### 17.15 Version Control
+
+Planned commit message:
+
+`feat: finalise frontend architecture and production validation`
+
+The final commit will record the frontend changes,
+dynamic routing implementation, obsolete asset removal
+and updated technical documentation.
+
+Commit, push and remote verification remain pending.
+
+### 17.16 Milestone Completion Status
+
+| Deliverable | Status |
+|---|---|
+| Frontend architecture | Complete |
+| Page components and routing | Complete |
+| Shared application layout | Complete |
+| Responsive navigation | Complete |
+| Dynamic project routes | Complete |
+| Dynamic article routes | Complete |
+| Client-side error handling | Complete |
+| Code and asset cleanup | Complete |
+| Production build validation | Passed |
+| ESLint validation | Passed |
+| Desktop navigation testing | Passed |
+| Mobile navigation testing | Passed |
+| Basic keyboard accessibility testing | Passed |
+| Homepage network validation | Passed |
+| Final documentation review | Pending |
+| Git commit | Pending |
+| GitHub push | Pending |
+| Remote repository verification | Pending |
+
+Milestone 06 will be formally closed after the final
+documentation review, successful commit, GitHub push
+and remote repository verification.

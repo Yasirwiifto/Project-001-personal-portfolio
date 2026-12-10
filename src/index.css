@@ -34,10 +34,6 @@
   }
 }
 
-#social .button-icon {
-  filter: invert(1) brightness(2);
-}
-
 #root {
   width: 1126px;
   max-width: 100%;
@@ -85,8 +81,7 @@ p {
   margin: 0;
 }
 
-code,
-.counter {
+ code {
   font-family: var(--mono);
   display: inline-flex;
   border-radius: 4px;

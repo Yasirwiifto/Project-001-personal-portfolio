@@ -2,39 +2,39 @@ import { Link, useParams } from 'react-router'
 import { projects } from '../data/projects'
 
 function ProjectDetails() {
-    const { slug } = useParams()
+  const { slug } = useParams()
 
-    const project = projects.find(
-        (project) => project.slug === slug
-    )
+  const project = projects.find(
+    (project) => project.slug === slug
+  )
 
-    if (!project) {
-        return (
-            <section>
-                <h1>Project Not Found</h1>
-                <p>The requested project could not be found.</p>
-                <Link to="/projects">Back to Projects</Link>
-            </section>
-        )
-    }
-
+  if (!project) {
     return (
-        <section>
-            <h1>{project.title}</h1>
-            <p>{project.description}</p>
-            <p>Status: {project.status}</p>
-
-            <h2>Technologies</h2>
-
-            <ul>
-                {project.technologies.map((technology) => (
-                    <li key={technology}>{technology}</li>
-                ))}
-            </ul>
-
-            <Link to="/projects">Back to Projects</Link>
-        </section>
+      <section>
+        <h1>Project Not Found</h1>
+        <p>The requested project could not be found.</p>
+        <Link to="/projects">Back to Projects</Link>
+      </section>
     )
+  }
+
+  return (
+    <section>
+      <h1>{project.title}</h1>
+      <p>{project.description}</p>
+      <p>Status: {project.status}</p>
+
+      <h2>Technologies</h2>
+
+      <ul>
+        {project.technologies.map((technology) => (
+          <li key={technology}>{technology}</li>
+        ))}
+      </ul>
+
+      <Link to="/projects">Back to Projects</Link>
+    </section>
+  )
 }
 
 export default ProjectDetails
