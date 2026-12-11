@@ -1,7 +1,11 @@
+
 import { Link } from 'react-router'
 import { projects } from '../data/projects'
+import useLanguage from '../routing/useLanguage'
 
 function Projects() {
+  const { localizePath } = useLanguage()
+
   return (
     <section>
       <h1>Projects</h1>
@@ -14,7 +18,7 @@ function Projects() {
         {projects.map((project) => (
           <article key={project.slug}>
             <h2>
-              <Link to={`/projects/${project.slug}`}>
+              <Link to={localizePath(`/projects/${project.slug}`)}>
                 {project.title}
               </Link>
             </h2>

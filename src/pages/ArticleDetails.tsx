@@ -1,8 +1,11 @@
+
 import { Link, useParams } from 'react-router'
 import { articles } from '../data/articles'
+import useLanguage from '../routing/useLanguage'
 
 function ArticleDetails() {
   const { slug } = useParams()
+  const { localizePath } = useLanguage()
 
   const article = articles.find(
     (article) => article.slug === slug
@@ -13,7 +16,10 @@ function ArticleDetails() {
       <section>
         <h1>Article Not Found</h1>
         <p>The requested article could not be found.</p>
-        <Link to="/blog">Back to Blog</Link>
+
+        <Link to={localizePath('/blog')}>
+          Back to Blog
+        </Link>
       </section>
     )
   }
@@ -25,7 +31,9 @@ function ArticleDetails() {
       <p>Category: {article.category}</p>
       <p>Status: {article.status}</p>
 
-      <Link to="/blog">Back to Blog</Link>
+      <Link to={localizePath('/blog')}>
+        Back to Blog
+      </Link>
     </section>
   )
 }

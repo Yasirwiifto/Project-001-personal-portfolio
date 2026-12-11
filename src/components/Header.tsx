@@ -1,11 +1,19 @@
+
 import { useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router'
+import { useTranslation } from 'react-i18next'
+
 import Navigation from './Navigation'
+import useLanguage from '../routing/useLanguage'
 
 function Header() {
   const location = useLocation()
+  const { t } = useTranslation()
+  const { localizePath } = useLanguage()
+
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [previousLocation, setPreviousLocation] = useState(location.key)
+
   const menuButtonRef = useRef<HTMLButtonElement>(null)
 
   if (previousLocation !== location.key) {
@@ -31,12 +39,14 @@ function Header() {
     >
       <div className="header-container">
         <Link
-          to="/"
+          to={localizePath()}
           className="brand"
-          aria-label="Yasir Mohamed — Home"
+          aria-label={t('header.homeLabel', {
+            defaultValue: 'Yasir Mohamed — Home',
+          })}
           onClick={() => setIsMenuOpen(false)}
         >
-          Yasir Mohamed<span>.</span>
+          {t('common.brandName')}<span>.</span>
         </Link>
 
         <button
@@ -50,7 +60,10 @@ function Header() {
           <span aria-hidden="true">
             {isMenuOpen ? '✕' : '☰'}
           </span>
-          {isMenuOpen ? 'Close' : 'Menu'}
+
+          {isMenuOpen
+            ? t('header.close', { defaultValue: 'Close' })
+            : t('header.menu', { defaultValue: 'Menu' })}
         </button>
 
         <Navigation
