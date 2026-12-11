@@ -1,0 +1,30 @@
+
+{
+  "common": {
+    "brandName": "Yasir Mohamed",
+    "language": "Luqadda",
+    "english": "Ingiriisi",
+    "somali": "Soomaali",
+    "switchLanguage": "Beddel luqadda"
+  },
+  "navigation": {
+    "home": "Bogga Hore",
+    "about": "Aniga",
+    "experience": "Khibradda",
+    "projects": "Mashaariicda",
+    "blog": "Maqaallada",
+    "contact": "Xiriirka",
+    "ariaLabel": "Hagidda ugu weyn"
+  },
+  "header": {
+    "menu": "Liiska",
+    "close": "Xir",
+    "homeLabel": "Yasir Mohamed — Bogga Hore"
+  },
+  "home": {
+    "greeting": "Salaan, waxaan ahay",
+    "headline": "Waxaan hiigsanayaa inaan noqdo xirfadle Cloud iyo IT",
+    "viewProjects": "Eeg Mashaariicda",
+    "contactMe": "Ila Soo Xiriir"
+  }
+}

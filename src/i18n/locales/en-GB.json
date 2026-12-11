@@ -1,0 +1,30 @@
+
+{
+  "common": {
+    "brandName": "Yasir Mohamed",
+    "language": "Language",
+    "english": "English",
+    "somali": "Somali",
+    "switchLanguage": "Change language"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "blog": "Blog",
+    "contact": "Contact",
+    "ariaLabel": "Main navigation"
+  },
+  "header": {
+    "menu": "Menu",
+    "close": "Close",
+    "homeLabel": "Yasir Mohamed — Home"
+  },
+  "home": {
+    "greeting": "Hello, I'm",
+    "headline": "Aspiring Cloud & IT Professional",
+    "viewProjects": "View Projects",
+    "contactMe": "Contact Me"
+  }
+}
