@@ -4,6 +4,7 @@ import { Link, useLocation } from 'react-router'
 import { useTranslation } from 'react-i18next'
 
 import Navigation from './Navigation'
+import LanguageSwitcher from './LanguageSwitcher'
 import useLanguage from '../routing/useLanguage'
 
 function Header() {
@@ -70,6 +71,7 @@ function Header() {
           isOpen={isMenuOpen}
           onNavigate={closeMenu}
         />
+        <LanguageSwitcher />
       </div>
     </header>
   )
