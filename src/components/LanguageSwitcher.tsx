@@ -1,4 +1,3 @@
-
 import { Link, useLocation, useParams } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import {
@@ -7,6 +6,7 @@ import {
     getLocalizedPath,
     isSupportedLanguage,
 } from '../routing/languages'
+import { setPreferredLanguage } from '../routing/languagePreference'
 
 function LanguageSwitcher() {
     const { lang } = useParams<{ lang: string }>()
@@ -48,6 +48,7 @@ function LanguageSwitcher() {
                         lang={LANGUAGE_LOCALES[language]}
                         hrefLang={LANGUAGE_LOCALES[language]}
                         replace={isActive}
+                        onClick={() => setPreferredLanguage(language)}
                     >
                         {language.toUpperCase()}
                     </Link>

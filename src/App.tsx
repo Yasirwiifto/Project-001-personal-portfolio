@@ -1,4 +1,3 @@
-
 import {
   Routes,
   Route,
@@ -23,12 +22,18 @@ import {
   getLocalizedPath,
 } from './routing/languages'
 
+import { getPreferredLanguage } from './routing/languagePreference'
+
 function LegacyRedirect() {
   const { pathname, search, hash } = useLocation()
 
+  const language = pathname === '/'
+    ? getPreferredLanguage()
+    : DEFAULT_LANGUAGE
+
   return (
     <Navigate
-      to={`${getLocalizedPath(DEFAULT_LANGUAGE, pathname)}${search}${hash}`}
+      to={`${getLocalizedPath(language, pathname)}${search}${hash}`}
       replace
     />
   )
@@ -38,7 +43,6 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<LegacyRedirect />} />
-
       <Route path="/about" element={<LegacyRedirect />} />
       <Route path="/experience" element={<LegacyRedirect />} />
       <Route path="/projects" element={<LegacyRedirect />} />
