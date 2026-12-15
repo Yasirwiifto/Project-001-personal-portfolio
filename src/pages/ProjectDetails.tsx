@@ -13,7 +13,7 @@ function ProjectDetails() {
 
   if (!project) {
     return (
-      <section>
+      <section lang="en-GB">
         <h1>Project Not Found</h1>
         <p>The requested project could not be found.</p>
 
@@ -25,7 +25,7 @@ function ProjectDetails() {
   }
 
   return (
-    <section>
+    <section lang="en-GB">
       <h1>{project.title}</h1>
       <p>{project.description}</p>
       <p>Status: {project.status}</p>

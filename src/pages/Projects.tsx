@@ -7,7 +7,7 @@ function Projects() {
   const { localizePath } = useLanguage()
 
   return (
-    <section>
+    <section lang="en-GB">
       <h1>Projects</h1>
       <p>
         Explore my projects, technical implementations

@@ -7,7 +7,7 @@ function Blog() {
   const { localizePath } = useLanguage()
 
   return (
-    <section>
+    <section lang="en-GB">
       <h1>Blog</h1>
       <p>
         Articles, research, reflections and personal insights.

@@ -13,7 +13,7 @@ function ArticleDetails() {
 
   if (!article) {
     return (
-      <section>
+      <section lang="en-GB">
         <h1>Article Not Found</h1>
         <p>The requested article could not be found.</p>
 
@@ -25,7 +25,7 @@ function ArticleDetails() {
   }
 
   return (
-    <section>
+    <section lang="en-GB">
       <h1>{article.title}</h1>
       <p>{article.description}</p>
       <p>Category: {article.category}</p>
