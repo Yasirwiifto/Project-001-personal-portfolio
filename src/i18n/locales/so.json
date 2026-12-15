@@ -1,4 +1,3 @@
-
 {
   "common": {
     "brandName": "Yasir Mohamed",
@@ -24,6 +23,7 @@
   "home": {
     "greeting": "Salaan, waxaan ahay",
     "headline": "Waxaan hiigsanayaa inaan noqdo xirfadle Cloud iyo IT",
+    "description": "Waxaan kobcinayaa xirfadahayga Cloud Computing, Networking iyo IT Support, anigoo dhisaya mashaariic muujinaya aqoontayda iyo waayo-aragnimadayda.",
     "viewProjects": "Eeg Mashaariicda",
     "contactMe": "Ila Soo Xiriir"
   }

@@ -1,9 +1,47 @@
+
+import { Link } from 'react-router'
+import { useTranslation } from 'react-i18next'
+import useLanguage from '../routing/useLanguage'
+
 function Home() {
+  const { t } = useTranslation()
+  const { localizePath } = useLanguage()
+
   return (
-    <section lang="en-GB">
-      <h1>Yasir Mohamed</h1>
-      <h2>Aspiring Cloud & IT Professional</h2>
-      <p>Welcome to my personal website and professional portfolio.</p>
+    <section className="home-hero">
+      <div className="hero-content">
+        <p className="hero-greeting">
+          {t('home.greeting')}
+        </p>
+
+        <h1 className="hero-name">
+          {t('common.brandName')}
+        </h1>
+
+        <h2 className="hero-headline">
+          {t('home.headline')}
+        </h2>
+
+        <p className="hero-description">
+          {t('home.description')}
+        </p>
+
+        <div className="hero-actions">
+          <Link
+            to={localizePath('/projects')}
+            className="hero-button hero-button-primary"
+          >
+            {t('home.viewProjects')}
+          </Link>
+
+          <Link
+            to={localizePath('/contact')}
+            className="hero-button hero-button-secondary"
+          >
+            {t('home.contactMe')}
+          </Link>
+        </div>
+      </div>
     </section>
   )
 }

@@ -1,4 +1,3 @@
-
 {
   "common": {
     "brandName": "Yasir Mohamed",
@@ -24,6 +23,7 @@
   "home": {
     "greeting": "Hello, I'm",
     "headline": "Aspiring Cloud & IT Professional",
+    "description": "I'm developing practical skills in cloud computing, networking and IT support while building projects that demonstrate my knowledge and experience.",
     "viewProjects": "View Projects",
     "contactMe": "Contact Me"
   }
