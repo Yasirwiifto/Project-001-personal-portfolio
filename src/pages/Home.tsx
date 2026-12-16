@@ -2,6 +2,7 @@
 import { Link } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import useLanguage from '../routing/useLanguage'
+import CloudArchitecture from '../components/CloudArchitecture'
 
 function Home() {
   const { t } = useTranslation()
@@ -41,6 +42,10 @@ function Home() {
             {t('home.contactMe')}
           </Link>
         </div>
+      </div>
+
+      <div className="hero-visual">
+        <CloudArchitecture />
       </div>
     </section>
   )

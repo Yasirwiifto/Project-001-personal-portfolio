@@ -389,7 +389,7 @@ code {
 
 .home-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   align-items: center;
   gap: 48px;
   min-height: 460px;
@@ -496,5 +496,33 @@ code {
 
   .hero-button {
     width: 100%;
+  }
+}
+
+/* Cloud architecture visual */
+
+.hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.cloud-architecture {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  color: var(--accent);
+  font-family: var(--mono);
+}
+
+@media (width < 768px) {
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cloud-architecture {
+    max-width: 340px;
   }
 }
