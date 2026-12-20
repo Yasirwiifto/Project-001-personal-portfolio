@@ -995,3 +995,39 @@ code {
 .blog-empty-state p {
   color: #b1c3c5;
 }
+/* Contact page */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-card h2 {
+  color: var(--accent);
+  font-size: 22px;
+  margin: 0;
+}
+
+.contact-card .profile-action {
+  margin-top: auto;
+}
+
+.contact-location {
+  margin-top: 32px;
+  color: var(--text);
+}
+
+@media (max-width: 767px) {
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+}

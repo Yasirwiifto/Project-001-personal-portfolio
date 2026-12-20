@@ -143,5 +143,24 @@
     "notFoundHeading": "Article Not Found",
     "notFoundDescription": "The requested article could not be found.",
     "backToBlog": "Back to Blog"
+  },
+  "contact": {
+    "heading": "Contact",
+    "description": "Let's connect and discuss professional opportunities, technology and collaboration.",
+    "email": "Email",
+    "emailDescription": "Professional enquiries and opportunities.",
+    "emailAction": "Send an email",
+    "linkedin": "LinkedIn",
+    "linkedinDescription": "Connect with me professionally.",
+    "linkedinAction": "View LinkedIn profile",
+    "github": "GitHub",
+    "githubDescription": "Explore my projects and technical work.",
+    "githubAction": "View GitHub profile",
+    "location": "London, United Kingdom"
+  },
+  "notFound": {
+    "heading": "404 — Page Not Found",
+    "description": "The page you are looking for does not exist.",
+    "backHome": "Back to Homepage"
   }
 }

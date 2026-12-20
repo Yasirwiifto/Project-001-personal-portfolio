@@ -143,5 +143,24 @@
     "notFoundHeading": "Maqaalka Lama Helin",
     "notFoundDescription": "Maqaalka aad codsatay lama helin.",
     "backToBlog": "Ku Noqo Maqaallada"
+  },
+  "contact": {
+    "heading": "Xidhiidh",
+    "description": "Aan ka wada hadalno fursadaha shaqo, tiknoolajiyada iyo iskaashiga.",
+    "email": "Iimayl",
+    "emailDescription": "Weydiimaha iyo fursadaha shaqo.",
+    "emailAction": "Dir iimayl",
+    "linkedin": "LinkedIn",
+    "linkedinDescription": "Igu xidhnow si xirfadeed.",
+    "linkedinAction": "Booqo bogga LinkedIn",
+    "github": "GitHub",
+    "githubDescription": "Eeg mashaariicdayda iyo shaqadayda farsamo.",
+    "githubAction": "Booqo bogga GitHub",
+    "location": "London, Boqortooyada Midowday"
+  },
+  "notFound": {
+    "heading": "404 — Bogga Lama Helin",
+    "description": "Bogga aad raadinayso ma jiro.",
+    "backHome": "Ku Noqo Bogga Hore"
   }
 }
