@@ -52,5 +52,87 @@
         "description": "Bog shakhsiyadeed iyo portfolio xirfadeed oo la jaanqaadaya cabbirrada shaashadaha kala duwan, laguna dhisay React iyo TypeScript."
       }
     }
+  },
+  "about": {
+    "heading": "Aniga Igu Saabsan",
+    "headline": "Waxaan hiigsanayaa inaan noqdo xirfadle Cloud iyo IT",
+    "introduction": "Waxaan ahay qof ku nool London oo hiigsanaya xirfad IT, isla markaana kobcinaya xirfadihiisa Cloud Computing, Networking iyo taageerada farsamada.",
+    "journeyHeading": "Safarkayga Xirfadeed",
+    "journeyDescription": "Waxaan isku daraa waxbarashada farsamada, waxbarashada madaxbannaan iyo mashaariicda wax-ku-oolka ah si aan u dhisto xirfad teknoolojiyadeed. Hadafkaygu waa inaan horumariyo xalal wax-ku-ool ah, xalliyo dhibaatooyinka farsamada, kana qayb qaato horumarinta hay'adaha anigoo bixiya adeegyo IT oo lagu kalsoonaan karo.",
+    "interestsHeading": "Meelaha Aan Xiiseeyo",
+    "interests": {
+      "cloud": "Cloud Computing",
+      "support": "IT Support",
+      "networking": "Networking",
+      "linux": "Linux",
+      "security": "Cybersecurity"
+    },
+    "valuesHeading": "Qiyamkayga",
+    "values": {
+      "integrity": "Daacadnimo",
+      "learning": "Waxbarasho Joogto ah",
+      "responsibility": "Mas'uuliyad",
+      "community": "Saamaynta Bulshada"
+    }
+  },
+  "experience": {
+    "heading": "Khibradda",
+    "description": "Khibraddayda shaqo, horumarka farsamada, hoggaaminta iyo ka qaybqaadashada bulshada.",
+    "technicalHeading": "Horumarka Farsamada",
+    "professionalHeading": "Khibradda Shaqo",
+    "status": {
+      "inProgress": "Socda",
+      "completed": "La dhammaystiray",
+      "certificate": "Shahaadada Dhammaystirka Koorsada"
+    },
+    "training": {
+      "aPlus": {
+        "title": "CompTIA A+",
+        "description": "Qalabka kombiyuutarka, nidaamyada hawlgalka, taageerada farsamada iyo xallinta ciladaha."
+      },
+      "networkPlus": {
+        "title": "CompTIA Network+",
+        "description": "Aasaaska shabakadaha, kaabayaasha shabakadaha iyo xallinta ciladaha."
+      },
+      "aws": {
+        "title": "AWS Cloud Practitioner Essentials",
+        "description": "Aasaaska Cloud Computing, adeegyada AWS, amniga iyo qiimaha adeegyada Cloud."
+      }
+    },
+    "roles": {
+      "interviewPanel": {
+        "title": "Xubin Guddiga Wareysiyada",
+        "organisation": "Islington Council",
+        "context": "Shaqaalaysiinta Isuduwaha Ka Qaybgalka iyo Xiriirka",
+        "responsibility1": "Dib u eegay codsiyada shaqada iyo habka dhibcaha wareysiyada.",
+        "responsibility2": "Qiimeeyay musharrixiinta kana qayb qaatay go'aamada kama dambaysta ah."
+      },
+      "sanctuaryPanel": {
+        "title": "Xubin Guddiga Deeqaha Bulshada Sanctuary",
+        "organisation": "Islington Council",
+        "period": "Oktoobar 2024 – Hadda",
+        "responsibility1": "Gacan ka geystay qoondaynta £500,000 oo maalgelin ah oo loogu talagalay bulshooyinka magangelyo doonka ah.",
+        "responsibility2": "Qiimeeyay codsiyada, anigoo tixgelinaya caddaaladda iyo saamaynta bulshada."
+      },
+      "youthIntern": {
+        "title": "Tababarte U Dooda Ka Qaybgalka Dhallinyarada",
+        "organisation": "Islington Council",
+        "responsibility1": "Sameeyay cilmi-baaris ku salaysan dood-kooxeedyo iyo wareysiyo.",
+        "responsibility2": "Ka qayb qaatay diyaarinta warbixinno lagu horumarinayo adeegyada dhallinyarada.",
+        "responsibility3": "Taageeray maalinta xirfadaha iyo munaasabadaha wacyigelinta bulshada."
+      },
+      "youthCoach": {
+        "title": "Shaqaale Dhallinyaro / Tababare Kubadda Cagta",
+        "organisation": "Jubba Youth Community Association",
+        "responsibility1": "Qabtay kulamo dhallinyaro iyo munaasabado bulsho.",
+        "responsibility2": "Maareeyay hawlaha maamulka iyo abaabulka maalmaha ciyaaraha.",
+        "responsibility3": "Horumariyay xirfadaha xiriirka iyo hoggaaminta anigoo si joogto ah ula shaqaynaya dhallinyarada iyo xubnaha bulshada."
+      }
+    },
+    "cv": {
+      "heading": "Ma Xiisaynaysaa Khibraddayda Xirfadeed?",
+      "description": "Fadlan ila soo xiriir si aad u codsato CV-gayga ama aan uga wada hadalno fursadaha shaqo.",
+      "button": "Codso CV-gayga"
+    }
   }
 }

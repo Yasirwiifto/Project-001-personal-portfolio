@@ -52,5 +52,87 @@
         "description": "A responsive personal website and professional portfolio built using React and TypeScript."
       }
     }
+  },
+  "about": {
+    "heading": "About Me",
+    "headline": "Aspiring Cloud & IT Professional",
+    "introduction": "I'm a London-based aspiring IT professional developing practical skills in cloud computing, networking and technical support.",
+    "journeyHeading": "My Professional Journey",
+    "journeyDescription": "I combine technical education, independent learning and hands-on projects to build a career in technology. My goal is to develop practical solutions, solve technical problems and contribute to organisations through reliable IT services.",
+    "interestsHeading": "Areas of Interest",
+    "interests": {
+      "cloud": "Cloud Computing",
+      "support": "IT Support",
+      "networking": "Networking",
+      "linux": "Linux",
+      "security": "Cybersecurity"
+    },
+    "valuesHeading": "My Values",
+    "values": {
+      "integrity": "Integrity",
+      "learning": "Continuous Learning",
+      "responsibility": "Responsibility",
+      "community": "Community Impact"
+    }
+  },
+  "experience": {
+    "heading": "Experience",
+    "description": "My professional experience, technical development, leadership and community involvement.",
+    "technicalHeading": "Technical Development",
+    "professionalHeading": "Professional Experience",
+    "status": {
+      "inProgress": "In progress",
+      "completed": "Completed",
+      "certificate": "Course Completion Certificate"
+    },
+    "training": {
+      "aPlus": {
+        "title": "CompTIA A+",
+        "description": "Computer hardware, operating systems, technical support and troubleshooting."
+      },
+      "networkPlus": {
+        "title": "CompTIA Network+",
+        "description": "Networking fundamentals, network infrastructure and troubleshooting."
+      },
+      "aws": {
+        "title": "AWS Cloud Practitioner Essentials",
+        "description": "Cloud computing fundamentals, AWS services, security and cloud pricing."
+      }
+    },
+    "roles": {
+      "interviewPanel": {
+        "title": "Interview Panel Member",
+        "organisation": "Islington Council",
+        "context": "Participation & Engagement Coordinator recruitment",
+        "responsibility1": "Reviewed applications and interview scoring criteria.",
+        "responsibility2": "Assessed candidates and contributed to final decisions."
+      },
+      "sanctuaryPanel": {
+        "title": "Sanctuary Grants Community Panel Member",
+        "organisation": "Islington Council",
+        "period": "October 2024 – Present",
+        "responsibility1": "Helped direct £500,000 in funding towards sanctuary-seeking communities.",
+        "responsibility2": "Evaluated applications and considered fairness and community impact."
+      },
+      "youthIntern": {
+        "title": "Youth Peer Engagement Advocate Intern",
+        "organisation": "Islington Council",
+        "responsibility1": "Conducted research through focus groups and interviews.",
+        "responsibility2": "Contributed to reports aimed at improving youth services.",
+        "responsibility3": "Supported Careers Day and outreach events."
+      },
+      "youthCoach": {
+        "title": "Youth Worker / Football Coach",
+        "organisation": "Jubba Youth Community Association",
+        "responsibility1": "Delivered youth sessions and community events.",
+        "responsibility2": "Managed administrative duties and match-day organisation.",
+        "responsibility3": "Developed communication and leadership skills through regular work with young people and community members."
+      }
+    },
+    "cv": {
+      "heading": "Interested in my professional background?",
+      "description": "Please contact me to request a copy of my CV or discuss professional opportunities.",
+      "button": "Request My CV"
+    }
   }
 }
