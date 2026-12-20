@@ -34,6 +34,12 @@
     "viewAllProjects": "View All Projects"
   },
   "projects": {
+    "heading": "Projects",
+    "description": "Explore my projects, technical implementations and case studies.",
+    "technologies": "Technologies",
+    "backToProjects": "Back to Projects",
+    "notFoundHeading": "Project Not Found",
+    "notFoundDescription": "The requested project could not be found.",
     "statusLabel": "Status",
     "status": {
       "In progress": "In progress",

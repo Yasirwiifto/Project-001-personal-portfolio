@@ -1,9 +1,11 @@
 
 import { Link, useParams } from 'react-router'
+import { useTranslation } from 'react-i18next'
 import { projects } from '../data/projects'
 import useLanguage from '../routing/useLanguage'
 
 function ProjectDetails() {
+  const { t } = useTranslation()
   const { slug } = useParams()
   const { localizePath } = useLanguage()
 
@@ -13,24 +15,33 @@ function ProjectDetails() {
 
   if (!project) {
     return (
-      <section lang="en-GB">
-        <h1>Project Not Found</h1>
-        <p>The requested project could not be found.</p>
+      <section className="project-details">
+        <h1>{t('projects.notFoundHeading')}</h1>
+
+        <p>{t('projects.notFoundDescription')}</p>
 
         <Link to={localizePath('/projects')}>
-          Back to Projects
+          {t('projects.backToProjects')}
         </Link>
       </section>
     )
   }
 
   return (
-    <section lang="en-GB">
-      <h1>{project.title}</h1>
-      <p>{project.description}</p>
-      <p>Status: {project.status}</p>
+    <section className="project-details">
+      <h1>
+        {t(`projects.items.${project.slug}.title`)}
+      </h1>
 
-      <h2>Technologies</h2>
+      <p>
+        {t(`projects.items.${project.slug}.description`)}
+      </p>
+
+      <p>
+        {t('projects.statusLabel')}: {t(`projects.status.${project.status}`)}
+      </p>
+
+      <h2>{t('projects.technologies')}</h2>
 
       <ul>
         {project.technologies.map((technology) => (
@@ -39,7 +50,7 @@ function ProjectDetails() {
       </ul>
 
       <Link to={localizePath('/projects')}>
-        Back to Projects
+        {t('projects.backToProjects')}
       </Link>
     </section>
   )

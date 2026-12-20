@@ -34,6 +34,12 @@
     "viewAllProjects": "Eeg Dhammaan Mashaariicda"
   },
   "projects": {
+    "heading": "Mashaariicda",
+    "description": "Baro mashaariicdayda, hirgelinta farsamada iyo daraasadaha mashaariicda.",
+    "technologies": "Teknoolojiyada",
+    "backToProjects": "Ku Noqo Mashaariicda",
+    "notFoundHeading": "Mashruuca Lama Helin",
+    "notFoundDescription": "Mashruuca aad raadisay lama helin.",
     "statusLabel": "Xaaladda",
     "status": {
       "In progress": "Socda",
