@@ -26,5 +26,25 @@
     "description": "I'm developing practical skills in cloud computing, networking and IT support while building projects that demonstrate my knowledge and experience.",
     "viewProjects": "View Projects",
     "contactMe": "Contact Me"
+  },
+  "featuredProjects": {
+    "heading": "Featured Projects",
+    "description": "Explore my practical projects and technical learning.",
+    "viewProject": "View Project",
+    "viewAllProjects": "View All Projects"
+  },
+  "projects": {
+    "statusLabel": "Status",
+    "status": {
+      "In progress": "In progress",
+      "Completed": "Completed",
+      "Planned": "Planned"
+    },
+    "items": {
+      "personal-portfolio": {
+        "title": "Personal Portfolio Website",
+        "description": "A responsive personal website and professional portfolio built using React and TypeScript."
+      }
+    }
   }
 }

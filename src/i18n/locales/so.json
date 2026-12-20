@@ -26,5 +26,25 @@
     "description": "Waxaan kobcinayaa xirfadahayga Cloud Computing, Networking iyo IT Support, anigoo dhisaya mashaariic muujinaya aqoontayda iyo waayo-aragnimadayda.",
     "viewProjects": "Eeg Mashaariicda",
     "contactMe": "Ila Soo Xiriir"
+  },
+  "featuredProjects": {
+    "heading": "Mashaariicda Muhiimka ah",
+    "description": "Baro mashaariicdayda wax-ku-oolka ah iyo waxbarashadayda farsamada.",
+    "viewProject": "Eeg Mashruuca",
+    "viewAllProjects": "Eeg Dhammaan Mashaariicda"
+  },
+  "projects": {
+    "statusLabel": "Xaaladda",
+    "status": {
+      "In progress": "Socda",
+      "Completed": "La dhammaystiray",
+      "Planned": "La qorsheeyay"
+    },
+    "items": {
+      "personal-portfolio": {
+        "title": "Bogga Shakhsiga ah ee Portfolio-ga",
+        "description": "Bog shakhsiyadeed iyo portfolio xirfadeed oo la jaanqaadaya cabbirrada shaashadaha kala duwan, laguna dhisay React iyo TypeScript."
+      }
+    }
   }
 }
