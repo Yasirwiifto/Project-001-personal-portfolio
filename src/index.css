@@ -526,3 +526,136 @@ code {
     max-width: 340px;
   }
 }
+
+/* Featured projects */
+
+.featured-projects {
+  padding: 48px 16px;
+  text-align: left;
+  border-top: 1px solid var(--border);
+}
+
+.featured-projects>h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.featured-projects>p {
+  color: var(--text);
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.featured-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 28px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  min-width: 0;
+  max-width: 540px;
+}
+
+.project-card:hover {
+  border-color: var(--accent-border);
+}
+
+.project-card h3 {
+  color: var(--text-h);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.project-card p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.project-card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.project-card li {
+  padding: 6px 12px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.project-card a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: auto;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.project-card a:hover {
+  text-decoration: underline;
+}
+
+.featured-projects>a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 24px;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.featured-projects>a:hover {
+  background: var(--accent-bg);
+}
+
+.featured-projects a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Responsive featured projects */
+
+@media (width < 768px) {
+  .featured-projects {
+    padding: 32px 0;
+  }
+
+  .project-card {
+    padding: 20px;
+  }
+}
+
+@media (width < 480px) {
+  .featured-projects>a {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
