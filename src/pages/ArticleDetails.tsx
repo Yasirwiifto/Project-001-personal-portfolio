@@ -1,39 +1,40 @@
 
 import { Link, useParams } from 'react-router'
-import { articles } from '../data/articles'
+import { useTranslation } from 'react-i18next'
+import { publishedArticles } from '../data/articles'
 import useLanguage from '../routing/useLanguage'
 
 function ArticleDetails() {
   const { slug } = useParams()
+  const { t } = useTranslation()
   const { localizePath } = useLanguage()
 
-  const article = articles.find(
+  const article = publishedArticles.find(
     (article) => article.slug === slug
   )
 
-  if (!article) {
-    return (
-      <section lang="en-GB">
-        <h1>Article Not Found</h1>
-        <p>The requested article could not be found.</p>
-
-        <Link to={localizePath('/blog')}>
-          Back to Blog
-        </Link>
-      </section>
-    )
-  }
-
   return (
-    <section lang="en-GB">
-      <h1>{article.title}</h1>
-      <p>{article.description}</p>
-      <p>Category: {article.category}</p>
-      <p>Status: {article.status}</p>
-
-      <Link to={localizePath('/blog')}>
-        Back to Blog
-      </Link>
+    <section className="profile-page">
+      <div className="profile-introduction">
+        {article ? (
+          <div lang="en-GB">
+            <h1>{article.title}</h1>
+            <p>{article.description}</p>
+            <p>{article.category}</p>
+          </div>
+        ) : (
+          <>
+            <h1>{t('blog.notFoundHeading')}</h1>
+            <p>{t('blog.notFoundDescription')}</p>
+          </>
+        )}
+        <Link
+          className="profile-action"
+          to={localizePath('/blog')}
+        >
+          {t('blog.backToBlog')}
+        </Link>
+      </div>
     </section>
   )
 }

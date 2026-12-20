@@ -134,5 +134,14 @@
       "description": "Please contact me to request a copy of my CV or discuss professional opportunities.",
       "button": "Request My CV"
     }
+  },
+  "blog": {
+    "heading": "Blog",
+    "description": "Technical articles, practical learning experiences and insights into cloud computing, networking and IT support.",
+    "emptyHeading": "Articles coming soon",
+    "emptyDescription": "I'm preparing articles to share my technical knowledge, practical projects and learning journey.",
+    "notFoundHeading": "Article Not Found",
+    "notFoundDescription": "The requested article could not be found.",
+    "backToBlog": "Back to Blog"
   }
 }

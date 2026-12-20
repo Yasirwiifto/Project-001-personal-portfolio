@@ -134,5 +134,14 @@
       "description": "Fadlan ila soo xiriir si aad u codsato CV-gayga ama aan uga wada hadalno fursadaha shaqo.",
       "button": "Codso CV-gayga"
     }
+  },
+  "blog": {
+    "heading": "Maqaallada",
+    "description": "Maqaallo farsamo, waayo-aragnimo waxbarasho iyo aqoon ku saabsan Cloud Computing, Networking iyo IT Support.",
+    "emptyHeading": "Maqaallo dhowaan soo socda",
+    "emptyDescription": "Waxaan diyaarinayaa maqaallo aan ku wadaagayo aqoontayda farsamada, mashaariicdayda iyo safarkayga waxbarasho.",
+    "notFoundHeading": "Maqaalka Lama Helin",
+    "notFoundDescription": "Maqaalka aad codsatay lama helin.",
+    "backToBlog": "Ku Noqo Maqaallada"
   }
 }

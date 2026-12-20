@@ -936,6 +936,7 @@ code {
 }
 
 /* Responsive profile layout */
+/* Responsive profile layout */
 
 @media (max-width: 767px) {
   .profile-page {
@@ -978,4 +979,19 @@ code {
   .profile-action {
     width: 100%;
   }
+}
+
+/* Blog empty state */
+
+.blog-empty-state {
+  background: #122628;
+  border-color: var(--accent-border);
+}
+
+.blog-empty-state h2 {
+  color: var(--accent);
+}
+
+.blog-empty-state p {
+  color: #b1c3c5;
 }
